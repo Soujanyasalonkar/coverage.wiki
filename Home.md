@@ -10,7 +10,8 @@ The newest version of Spim is called QtSpim, and unlike all of the other version
 
 2. Select the particular version based on your operating system (This is for windows).
 
-![image](https://github.com/Soujanyasalonkar/coverage/assets/109354926/1f6d4ebf-cd25-470f-805f-61691a6ed1b9)
+![Screenshot (377)](https://github.com/Soujanyasalonkar/coverage/assets/109354926/3f95ad00-e282-4417-947f-2c1f6f69fcc9)
+
 
 3. Once it is downloaded go to the Downloads folder and install it.
 
@@ -45,7 +46,8 @@ The newest version of Spim is called QtSpim, and unlike all of the other version
 
 12. Once the program is loaded, go to the simulator -> Run/continue to run the program.
 
-![image](https://github.com/Soujanyasalonkar/coverage/assets/109354926/b2112d84-6dec-4e64-922e-4a53e78cbbb2)
+![Screenshot (378)](https://github.com/Soujanyasalonkar/coverage/assets/109354926/a3b20d9e-2386-4b09-801b-70841948161d)
+
 
 13. To check if you installed the qtspim correctly load the HelloWorld.s file which is present in the path where you installed qtspim initially (as per step 6).  Ignore the warning and click OK.
 
