@@ -23,7 +23,7 @@ The newest version of Spim is called QtSpim, and unlike all of the other version
 
 ![image](https://github.com/Soujanyasalonkar/coverage/assets/109354926/f1cb99bc-8d2e-42b6-814e-bfbce79a12d2)
 
-6. Next you have to select the folder in which you want to install it (or it will install in the default folder).
+6. Next you have to select the folder in which you want to install it (or it will install in the default folder i.e C drive).
 
 ![image](https://github.com/Soujanyasalonkar/coverage/assets/109354926/d7e985d5-2f04-469e-9f89-e1e78d728b90)
 
