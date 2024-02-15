@@ -37,8 +37,23 @@ The newest version of Spim is called QtSpim, and unlike all of the other version
 9. Then search in the search bar for “qtspim” and open it.
 10. It will open 2 windows. One is qtspim window for loading and running the program and other is console window for displaying the results.
 
+![image](https://github.com/Soujanyasalonkar/coverage/assets/109354926/bd623ed5-e27f-4c1f-b716-41ac722d027e)
 
+11. To run a program, go to the file -> load file and then select the folder in which code is there.
 
+![image](https://github.com/Soujanyasalonkar/coverage/assets/109354926/64c4759f-e8c4-4a7b-9533-4bbb984f06aa)
+
+12. Once the program is loaded, go to the simulator -> Run/continue to run the program.
+
+![image](https://github.com/Soujanyasalonkar/coverage/assets/109354926/b2112d84-6dec-4e64-922e-4a53e78cbbb2)
+
+13. To check if you installed the qtspim correctly load the HelloWorld.s file which is present in the path where you installed qtspim initially (as per step 6).  Ignore the warning and click OK.
+
+![image](https://github.com/Soujanyasalonkar/coverage/assets/109354926/80be28bb-7519-4e32-987c-2de50cfdf1cf)
+
+14. Run the program and if you get the output as HelloWorld then you have installed the qtspim correctly and it can be used further
+
+![image](https://github.com/Soujanyasalonkar/coverage/assets/109354926/9db719a6-566a-480d-9d03-9e73ae698bb9)
 
 
 
