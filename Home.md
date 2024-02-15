@@ -36,9 +36,16 @@ The newest version of Spim is called QtSpim, and unlike all of the other version
 ![image](https://github.com/Soujanyasalonkar/coverage/assets/109354926/bd16ca18-5884-4c67-b618-a3b4c89752e7)
 
 9. Then search in the search bar for “qtspim” and open it.
-10. It will open 2 windows. One is qtspim window for loading and running the program and other is console window for displaying the results.
+
+![image](https://github.com/Soujanyasalonkar/coverage/assets/109354926/8ca48b35-cfe0-4d76-9ab9-cb45de9241c3)
+
+10. It will open 2 windows. One is qtspim window for loading and running the program. 
 
 ![image](https://github.com/Soujanyasalonkar/coverage/assets/109354926/bd623ed5-e27f-4c1f-b716-41ac722d027e)
+
+Other is console window for displaying the results.
+
+![image](https://github.com/Soujanyasalonkar/coverage/assets/109354926/a3760b3c-019d-4ac1-abd4-1b17d8834c03)
 
 11. To run a program, go to the file -> load file and then select the folder in which code is there.
 
@@ -49,7 +56,11 @@ The newest version of Spim is called QtSpim, and unlike all of the other version
 ![Screenshot (378)](https://github.com/Soujanyasalonkar/coverage/assets/109354926/a3b20d9e-2386-4b09-801b-70841948161d)
 
 
-13. To check if you installed the qtspim correctly load the HelloWorld.s file which is present in the path where you installed qtspim initially (as per step 6).  Ignore the warning and click OK.
+13.To check if you installed the qtspim correctly:
+
+Load the HelloWorld.s file which is present in the path where you installed qtspim initially Follow the below path:
+
+C Drive > Program Files (x86) >Qtspim> Default Hello World Folder (as per step 6). Ignore the warning and click OK.
 
 ![image](https://github.com/Soujanyasalonkar/coverage/assets/109354926/80be28bb-7519-4e32-987c-2de50cfdf1cf)
 
